@@ -42,7 +42,7 @@ docker run -d --name mysql-campus \
 ### 2. 初始化数据库
 
 ```bash
-mysql -h 127.0.0.1 -P 3307 -u root -proot123 < sql/init.sql
+mysql -h 127.0.0.1 -P 3307 -u root -proot123 < sql/campus_parttime.sql
 ```
 
 ### 3. 启动后端
@@ -97,7 +97,7 @@ npm run dev
 ```
 jia/
 ├── sql/
-│   └── init.sql                    # 数据库初始化脚本
+│   └── campus_parttime.sql         # 完整数据库导出（结构+数据）
 ├── backend/                        # Spring Boot 后端
 │   ├── pom.xml
 │   └── src/main/
